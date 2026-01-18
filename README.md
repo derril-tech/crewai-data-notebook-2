@@ -1,8 +1,6 @@
 # 📊 Data Notebook
 **Powered by CrewAI + OpenAI**
 
-🌐 **[View Live Application](https://crewai-data-notebook.vercel.app/)**
-
 > **Transform your data into insights instantly. Upload CSVs, connect SQL tables, and get AI-generated analyses with SQL queries and narrative insights—powered by a multi-agent CrewAI workflow.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -226,7 +224,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 <div align="center">
 
 
-[Live Demo](https://crewai-data-notebook.vercel.app/) 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
 </div>
